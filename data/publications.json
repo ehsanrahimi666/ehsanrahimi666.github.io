@@ -22,6 +22,28 @@
     "verified": "Crossref"
   },
   {
+    "id": "p2026-crop-specific-vegetation-indices-phenological",
+    "year": 2026,
+    "title": "Crop-specific vegetation indices and phenological windows for spectral separability of 46 United States crops",
+    "authors": [
+      "E. Rahimi",
+      "C. Jung"
+    ],
+    "journal": "Scientific Reports",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1038/s41598-026-79394-1",
+    "url": "https://doi.org/10.1038/s41598-026-79394-1",
+    "identifier": null,
+    "language": "en",
+    "domain": "rs",
+    "theme": "rs-crop",
+    "citations": 0,
+    "award": null,
+    "verified": "Crossref"
+  },
+  {
     "id": "p2026-how-can-we-incorporate-species",
     "year": 2026,
     "title": "How can we incorporate species interactions into SDM-based climate change modelling?",
@@ -61,6 +83,28 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
+    "citations": 1,
+    "award": null,
+    "verified": "Crossref"
+  },
+  {
+    "id": "p2026-mapping-sesame-sesamum-indicum-l",
+    "year": 2026,
+    "title": "Mapping sesame (<em>Sesamum indicum</em> L.) flower cover from unmanned aerial vehicle multispectral imagery using Random Forest classification",
+    "authors": [
+      "E. Rahimi",
+      "C. Jung"
+    ],
+    "journal": "Agrosystems, Geosciences & Environment",
+    "volume": "9",
+    "issue": "4",
+    "pages": "e70509",
+    "doi": "10.1002/agg2.70509",
+    "url": "https://doi.org/10.1002/agg2.70509",
+    "identifier": null,
+    "language": "en",
+    "domain": "rs",
+    "theme": "rs-crop",
     "citations": 0,
     "award": null,
     "verified": "Crossref"
@@ -83,7 +127,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
-    "citations": 0,
+    "citations": 1,
     "award": null,
     "verified": "Crossref"
   },
@@ -105,7 +149,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
-    "citations": 1,
+    "citations": 2,
     "award": null,
     "verified": "Crossref"
   },
@@ -214,7 +258,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
-    "citations": 5,
+    "citations": 6,
     "award": null,
     "verified": "Crossref"
   },
@@ -236,7 +280,7 @@
     "language": "en",
     "domain": "pol",
     "theme": "pol-crop",
-    "citations": 14,
+    "citations": 15,
     "award": null,
     "verified": "Crossref"
   },
@@ -259,7 +303,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-lst",
-    "citations": 87,
+    "citations": 89,
     "award": null,
     "verified": "Crossref"
   },
@@ -304,7 +348,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-data",
-    "citations": 3,
+    "citations": 4,
     "award": null,
     "verified": "Crossref"
   },
@@ -327,7 +371,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-lst",
-    "citations": 9,
+    "citations": 10,
     "award": null,
     "verified": "Crossref"
   },
@@ -416,7 +460,7 @@
     "language": "en",
     "domain": "pol",
     "theme": "pol-data",
-    "citations": 13,
+    "citations": 14,
     "award": null,
     "verified": "Crossref"
   },
@@ -483,7 +527,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-lst",
-    "citations": 4,
+    "citations": 5,
     "award": null,
     "verified": "Crossref"
   },
@@ -817,7 +861,7 @@
     "language": "en",
     "domain": "sdm",
     "theme": "sdm-range",
-    "citations": 54,
+    "citations": 55,
     "award": [
       "Insects Best Paper Award 2026",
       "Top Downloaded Paper 2024–2025"
@@ -999,7 +1043,7 @@
     "language": "en",
     "domain": "pol",
     "theme": "pol-net",
-    "citations": 12,
+    "citations": 13,
     "award": null,
     "verified": "Crossref"
   },
@@ -1069,7 +1113,7 @@
     "language": "en",
     "domain": "pol",
     "theme": "pol-svc",
-    "citations": 65,
+    "citations": 68,
     "award": null,
     "verified": "Crossref"
   },
@@ -1092,7 +1136,7 @@
     "language": "en",
     "domain": "pol",
     "theme": "pol-svc",
-    "citations": 34,
+    "citations": 36,
     "award": null,
     "verified": "Crossref"
   },

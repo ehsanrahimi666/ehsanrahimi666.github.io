@@ -3,6 +3,36 @@
   "zenodo": "https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0002-8401-472X%22",
   "datasets": [
     {
+      "title": "Flowering chestnut (Castanea crenata) canopy in UAV RGB imagery: orthomosaics, reference polygons, trained segmentation models and evaluation outputs",
+      "year": 2026,
+      "authors": [
+        "Rahimi, Ehsan",
+        "Jung, Chuleui"
+      ],
+      "doi": "10.5281/zenodo.24440733",
+      "url": "https://doi.org/10.5281/zenodo.24440733"
+    },
+    {
+      "title": "WingTraits-Moths v1.0: colour, pattern and shape traits of 1,797 moth species from 426,818 citizen-science photographs",
+      "year": 2026,
+      "authors": [
+        "Rahimi, Ehsan",
+        "Jung, Chuleui"
+      ],
+      "doi": "10.5281/zenodo.24440757",
+      "url": "https://doi.org/10.5281/zenodo.24440757"
+    },
+    {
+      "title": "Field parcel boundaries of Iran for 2024 from Sentinel-2 image time series",
+      "year": 2026,
+      "authors": [
+        "Rahimi, Ehsan",
+        "Jung, Chuleui"
+      ],
+      "doi": "10.5281/zenodo.24270022",
+      "url": "https://doi.org/10.5281/zenodo.24270022"
+    },
+    {
       "title": "Taxonomically harmonized global index of plant distribution, trait, phylogeny and naturalization data",
       "year": 2026,
       "authors": [
@@ -174,14 +204,14 @@
     {
       "name": "cloudscape",
       "title": "Clear-Observation Availability and Cloud Analysis for Optical Satellite Image Time Series",
-      "version": "0.1.1",
+      "version": "0.3.0",
       "url": "https://github.com/ehsanrahimi666/cloudscape",
       "note": "Turns Landsat and Sentinel-2 cloud statistics into measures of whether an optical time-series study is feasible at a location, including the effect of cloud loss on phenology retrieval."
     },
     {
       "name": "surfscape",
       "title": "Composition and Configuration in Continuous Landscape Surfaces",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "url": "https://github.com/ehsanrahimi666/surfscape",
       "note": "Tests whether continuous landscape metrics on vegetation indices respond to composition or configuration, simulates continuous neutral landscapes and decomposes metric change between dates."
     },
