@@ -1,5 +1,49 @@
 [
   {
+    "id": "p2026-global-dataset-climatic-niche-grid",
+    "year": 2026,
+    "title": "A global dataset of climatic niche grid space for biodiversity",
+    "authors": [
+      "E. Rahimi",
+      "C. Jung"
+    ],
+    "journal": "Scientific Data",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1038/s41597-026-08979-2",
+    "url": "https://doi.org/10.1038/s41597-026-08979-2",
+    "identifier": null,
+    "language": "en",
+    "domain": "sdm",
+    "theme": "sdm-meth",
+    "citations": 0,
+    "award": null,
+    "verified": "Crossref"
+  },
+  {
+    "id": "p2026-global-inventory-ai-ready-datasets",
+    "year": 2026,
+    "title": "A Global Inventory of AI-Ready Datasets for Insect Pollinators: A Scoping Review",
+    "authors": [
+      "E. Rahimi",
+      "C. Jung"
+    ],
+    "journal": "Insects",
+    "volume": "17",
+    "issue": "12",
+    "pages": "1288",
+    "doi": "10.3390/insects17121288",
+    "url": "https://doi.org/10.3390/insects17121288",
+    "identifier": null,
+    "language": "en",
+    "domain": "pol",
+    "theme": "pol-data",
+    "citations": 0,
+    "award": null,
+    "verified": "Crossref"
+  },
+  {
     "id": "p2026-climate-change-may-expand-geographic",
     "year": 2026,
     "title": "Climate Change May Expand Geographic Distribution of Asian Butterflies Despite Climatic Niche Contraction",
@@ -66,6 +110,28 @@
     "verified": "Crossref"
   },
   {
+    "id": "p2026-machine-learning-datasets-insect-pollinators",
+    "year": 2026,
+    "title": "Machine-learning datasets for insect pollinators in the Republic of Korea",
+    "authors": [
+      "E. Rahimi",
+      "C. Jung"
+    ],
+    "journal": "Journal of Ecology and Environment",
+    "volume": "50",
+    "issue": null,
+    "pages": "29",
+    "doi": "10.5141/jee.26.065",
+    "url": "https://doi.org/10.5141/jee.26.065",
+    "identifier": null,
+    "language": "en",
+    "domain": "pol",
+    "theme": "pol-data",
+    "citations": 0,
+    "award": null,
+    "verified": "Crossref"
+  },
+  {
     "id": "p2026-mapping-peak-flowering-phenology-rapeseed",
     "year": 2026,
     "title": "Mapping peak flowering phenology of rapeseed (<em>Brassica napus</em>) in North Dakota using Landsat 8 and Sentinel-2",
@@ -83,7 +149,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
-    "citations": 1,
+    "citations": 2,
     "award": null,
     "verified": "Crossref"
   },
@@ -149,7 +215,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
-    "citations": 2,
+    "citations": 3,
     "award": null,
     "verified": "Crossref"
   },
@@ -214,7 +280,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
-    "citations": 19,
+    "citations": 20,
     "award": null,
     "verified": "Crossref"
   },
@@ -258,7 +324,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-crop",
-    "citations": 6,
+    "citations": 7,
     "award": null,
     "verified": "Crossref"
   },
@@ -348,7 +414,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-data",
-    "citations": 4,
+    "citations": 5,
     "award": null,
     "verified": "Crossref"
   },
@@ -460,7 +526,7 @@
     "language": "en",
     "domain": "pol",
     "theme": "pol-data",
-    "citations": 14,
+    "citations": 15,
     "award": null,
     "verified": "Crossref"
   },
@@ -817,7 +883,7 @@
     "language": "en",
     "domain": "rs",
     "theme": "rs-data",
-    "citations": 22,
+    "citations": 23,
     "award": null,
     "verified": "Crossref"
   },
@@ -839,7 +905,7 @@
     "language": "en",
     "domain": "sdm",
     "theme": "sdm-inv",
-    "citations": 2,
+    "citations": 3,
     "award": null,
     "verified": "Crossref"
   },
@@ -1021,7 +1087,7 @@
     "language": "en",
     "domain": "bio",
     "theme": "bio-corr",
-    "citations": 22,
+    "citations": 24,
     "award": null,
     "verified": "Crossref"
   },
@@ -1136,7 +1202,7 @@
     "language": "en",
     "domain": "pol",
     "theme": "pol-svc",
-    "citations": 36,
+    "citations": 37,
     "award": null,
     "verified": "Crossref"
   },

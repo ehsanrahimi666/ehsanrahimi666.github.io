@@ -17,6 +17,10 @@ What it does
 
 Only the Python standard library is used. Google Scholar sometimes blocks automated
 requests; when that happens the script keeps the previous numbers and says so.
+
+Optional: set the environment variable HOMEPAGE_CONTACT to an email address to include it
+in the User-Agent sent to Crossref and ORCID (their "polite pool"). Without it the script
+sends a plain User-Agent and works the same.
 """
 from __future__ import annotations
 
@@ -24,6 +28,7 @@ import argparse
 import datetime as dt
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -39,8 +44,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 ORCID_ID = "0000-0002-8401-472X"
 SCHOLAR_USER = "vUdulZUAAAAJ"
-CONTACT = "ehsanrahimi666@gmail.com"
-API_UA = f"ehsan-rahimi-homepage/1.0 (mailto:{CONTACT})"
+# Optional contact address for the Crossref/ORCID "polite" User-Agent, read from the
+# HOMEPAGE_CONTACT environment variable so it is not stored in the repository.
+CONTACT = os.environ.get("HOMEPAGE_CONTACT", "").strip()
+API_UA = f"ehsan-rahimi-homepage/1.0 (mailto:{CONTACT})" if CONTACT else "ehsan-rahimi-homepage/1.0"
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 BINOMIALS = ["Brassica napus", "Canis aureus", "Dama mesopotamica", "Vespa simillima", "Vespa velutina"]

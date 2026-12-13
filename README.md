@@ -38,6 +38,11 @@ asks which research theme each belongs to, updates citation counts from Google S
 rebuilds `index.html`. Options: `--dry-run` (report only), `--no-scholar` (skip Scholar,
 e.g. when Google shows a CAPTCHA), `--no-orcid`, `--no-build`.
 
+Optional: Crossref and ORCID give faster, more reliable service to requests that carry a
+contact email. To include yours, set it once in Windows (`setx HOMEPAGE_CONTACT "you@example.com"`,
+then open a new command window); the address is read from that environment variable and
+is not stored in the repository. Without it the script works the same.
+
 A paper reaches ORCID automatically when your ORCID record is linked to Crossref
 (ORCID → Works → Add → Search & link → Crossref Metadata Search) or when a journal
 pushes it there. Papers without a DOI must be added to `data/publications.json` by hand.

@@ -1,16 +1,16 @@
 {
   "source": "Google Scholar",
   "profile_url": "https://scholar.google.com/citations?user=vUdulZUAAAAJ&hl=en",
-  "retrieved": "2026-12-01",
-  "citations": 848,
+  "retrieved": "2026-12-13",
+  "citations": 859,
   "h_index": 16,
   "i10_index": 25,
   "citations_per_year": {
     "2021": 8,
     "2022": 33,
     "2023": 68,
-    "2024": 162,
-    "2025": 257,
-    "2026": 306
+    "2024": 161,
+    "2025": 258,
+    "2026": 317
   }
 }
